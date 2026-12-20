@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 580" fill="none">
+  <defs>
+    <linearGradient id="shirtBase" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#7eb6e6"/>
+      <stop offset="48%" stop-color="#5d9bd2"/>
+      <stop offset="100%" stop-color="#3f7cb3"/>
+    </linearGradient>
+    <linearGradient id="shirtShadow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#285884" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#1e4365" stop-opacity="0.06"/>
+    </linearGradient>
+    <linearGradient id="collarInner" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2c5c88"/>
+      <stop offset="100%" stop-color="#4e8bc2"/>
+    </linearGradient>
+  </defs>
+  <!-- Left & Right Sleeves -->
+  <path d="M138 92 L48 164 L82 238 L142 198 L142 105 Z" fill="url(#shirtBase)" stroke="#2a5a85" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M374 92 L464 164 L430 238 L370 198 L370 105 Z" fill="url(#shirtBase)" stroke="#2a5a85" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Sleeve cuffs -->
+  <path d="M48 164 L82 238 L94 230 L62 156 Z" fill="#4683ba" stroke="#2a5a85" stroke-width="2"/>
+  <path d="M464 164 L430 238 L418 230 L450 156 Z" fill="#4683ba" stroke="#2a5a85" stroke-width="2"/>
+  <!-- Main torso -->
+  <path d="M196 62 C218 46 294 46 316 62 L374 92 L368 205 L362 508 C312 528 200 528 150 508 L144 205 L138 92 Z" fill="url(#shirtBase)" stroke="#2a5a85" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Subtle vertical drape shadows -->
+  <path d="M172 180 C166 290 176 410 165 510 L185 514 C194 415 186 295 190 185 Z" fill="url(#shirtShadow)"/>
+  <path d="M338 180 C344 290 334 410 345 510 L325 514 C316 415 324 295 320 185 Z" fill="url(#shirtShadow)"/>
+  <path d="M144 205 Q172 224 184 265" stroke="#2a5a85" stroke-width="2" stroke-opacity="0.35" fill="none"/>
+  <path d="M368 205 Q340 224 328 265" stroke="#2a5a85" stroke-width="2" stroke-opacity="0.35" fill="none"/>
+  <!-- Collar back -->
+  <path d="M198 62 Q256 96 314 62 Q256 42 198 62 Z" fill="url(#collarInner)" stroke="#264f75" stroke-width="2"/>
+  <!-- Collar flaps -->
+  <path d="M198 62 L248 92 L226 132 L176 92 Z" fill="#89c0ee" stroke="#2a5a85" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M314 62 L264 92 L286 132 L336 92 Z" fill="#89c0ee" stroke="#2a5a85" stroke-width="2.2" stroke-linejoin="round"/>
+  <!-- Button placket -->
+  <rect x="247" y="92" width="18" height="428" fill="#6da7da" stroke="#2a5a85" stroke-width="1.6"/>
+  <!-- Buttons -->
+  <circle cx="256" cy="136" r="4.5" fill="#f1f5f9" stroke="#334155" stroke-width="1.2"/>
+  <circle cx="256" cy="196" r="4.5" fill="#f1f5f9" stroke="#334155" stroke-width="1.2"/>
+  <circle cx="256" cy="256" r="4.5" fill="#f1f5f9" stroke="#334155" stroke-width="1.2"/>
+  <circle cx="256" cy="316" r="4.5" fill="#f1f5f9" stroke="#334155" stroke-width="1.2"/>
+  <circle cx="256" cy="376" r="4.5" fill="#f1f5f9" stroke="#334155" stroke-width="1.2"/>
+  <circle cx="256" cy="436" r="4.5" fill="#f1f5f9" stroke="#334155" stroke-width="1.2"/>
+  <!-- Chest pocket -->
+  <path d="M294 205 L340 205 L340 258 L317 270 L294 258 Z" fill="#5291c8" stroke="#2a5a85" stroke-width="1.8"/>
+  <line x1="294" y1="216" x2="340" y2="216" stroke="#2a5a85" stroke-width="1.4" stroke-dasharray="4 3"/>
+  <!-- Bottom hem stitch -->
+  <path d="M150 494 Q256 516 362 494" stroke="#234c70" stroke-width="1.5" stroke-dasharray="5 4" fill="none"/>
+</svg>

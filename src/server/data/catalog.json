@@ -1,0 +1,78 @@
+[
+  {
+    "id": "FC-TSH-001",
+    "name": "Classic Crew Neck T-Shirt",
+    "brand": "FitCheck Basics",
+    "category": "tshirt",
+    "color": "Jet Black",
+    "fitType": "regular",
+    "image": "/garments/tshirt-black.png",
+    "views": {
+      "front": "/garments/tshirt-black.png"
+    },
+    "chartId": "fitcheck-basics-tops",
+    "description": "Original project black cotton crew-neck tee (front view provided)."
+  },
+  {
+    "id": "FC-SHIRT-002",
+    "name": "Oxford Button-Down Shirt",
+    "brand": "UrbanLoom",
+    "category": "shirt",
+    "color": "Sky Blue",
+    "fitType": "slim",
+    "image": "/garments/shirt-blue.svg",
+    "views": {
+      "front": "/garments/shirt-blue.svg",
+      "left": "/garments/shirt-blue-side.svg",
+      "right": "/garments/shirt-blue-side.svg",
+      "back": "/garments/shirt-blue-back.svg"
+    },
+    "chartId": "urbanloom-shirts",
+    "description": "Tailored button-down collar shirt with multi-view demo assets."
+  },
+  {
+    "id": "FC-DRESS-003",
+    "name": "A-Line Midi Dress",
+    "brand": "Aurelia Studio",
+    "category": "dress",
+    "color": "Burgundy",
+    "fitType": "regular",
+    "image": "/garments/dress-burgundy.svg",
+    "views": {
+      "front": "/garments/dress-burgundy.svg",
+      "back": "/garments/dress-burgundy-back.svg"
+    },
+    "chartId": "aurelia-dresses",
+    "description": "Structured bodice with flared A-line skirt (front & back views)."
+  },
+  {
+    "id": "FC-PANTS-004",
+    "name": "Tapered Chino Trousers",
+    "brand": "NordTrail",
+    "category": "pants",
+    "color": "Charcoal Slate",
+    "fitType": "regular",
+    "image": "/garments/pants-slate.svg",
+    "views": {
+      "front": "/garments/pants-slate.svg",
+      "back": "/garments/pants-slate-back.svg"
+    },
+    "chartId": "nordtrail-bottoms",
+    "description": "Mid-rise tapered cotton chinos (front & back views)."
+  },
+  {
+    "id": "FC-JKT-005",
+    "name": "Zip Bomber Jacket",
+    "brand": "MetroCraft",
+    "category": "jacket",
+    "color": "Olive Green",
+    "fitType": "relaxed",
+    "image": "/garments/jacket-olive.svg",
+    "views": {
+      "front": "/garments/jacket-olive.svg",
+      "back": "/garments/jacket-olive-back.svg"
+    },
+    "chartId": "metrocraft-jackets",
+    "description": "Lightweight ribbed-cuff zip bomber jacket (front & back views)."
+  }
+]

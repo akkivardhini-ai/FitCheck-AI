@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 580" fill="none">
+  <defs>
+    <linearGradient id="jktBack" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#536642"/>
+      <stop offset="50%" stop-color="#3f4e32"/>
+      <stop offset="100%" stop-color="#293320"/>
+    </linearGradient>
+    <linearGradient id="ribBack" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#293223"/>
+      <stop offset="100%" stop-color="#1b2216"/>
+    </linearGradient>
+  </defs>
+  <path d="M148 92 L52 192 L78 418 L134 416 L138 228 L152 160 Z" fill="url(#jktBack)" stroke="#1f2619" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M392 92 L488 192 L462 418 L406 416 L402 228 L388 160 Z" fill="url(#jktBack)" stroke="#1f2619" stroke-width="2.5" stroke-linejoin="round"/>
+  <rect x="78" y="410" width="56" height="32" rx="4" fill="url(#ribBack)" stroke="#151a11" stroke-width="2"/>
+  <rect x="406" y="410" width="56" height="32" rx="4" fill="url(#ribBack)" stroke="#151a11" stroke-width="2"/>
+  <path d="M204 64 Q270 46 336 64 L394 94 L402 478 L138 478 L146 94 Z" fill="url(#jktBack)" stroke="#1f2619" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M200 66 Q270 78 340 66 L332 46 Q270 60 208 46 Z" fill="url(#ribBack)" stroke="#151a11" stroke-width="2"/>
+  <rect x="138" y="468" width="264" height="44" rx="5" fill="url(#ribBack)" stroke="#151a11" stroke-width="2"/>
+  <!-- Center back seam -->
+  <line x1="270" y1="74" x2="270" y2="468" stroke="#1f2619" stroke-width="2" stroke-opacity="0.5"/>
+</svg>

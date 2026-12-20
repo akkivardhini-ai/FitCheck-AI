@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 680" fill="none">
+  <defs>
+    <linearGradient id="dressGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#a83254"/>
+      <stop offset="45%" stop-color="#7c1f3c"/>
+      <stop offset="100%" stop-color="#4e1024"/>
+    </linearGradient>
+    <linearGradient id="foldShade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2e0713" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#2e0713" stop-opacity="0.08"/>
+    </linearGradient>
+  </defs>
+  <!-- Bodice & straps -->
+  <path d="M180 62 L212 62 L224 128 Q256 146 288 128 L300 62 L332 62 L344 185 L318 274 L194 274 L168 185 Z" fill="url(#dressGrad)" stroke="#3e0d1d" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Waist band -->
+  <path d="M192 266 Q256 282 320 266 L324 292 Q256 308 188 292 Z" fill="#64162f" stroke="#3e0d1d" stroke-width="2"/>
+  <!-- Flared A-line skirt -->
+  <path d="M188 292 Q256 308 324 292 L428 622 Q256 658 84 622 Z" fill="url(#dressGrad)" stroke="#3e0d1d" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Natural skirt pleat shadows -->
+  <path d="M214 298 L142 630 L176 636 L228 302 Z" fill="url(#foldShade)"/>
+  <path d="M250 302 L238 640 L274 640 L264 302 Z" fill="url(#foldShade)"/>
+  <path d="M298 298 L370 630 L336 636 L284 302 Z" fill="url(#foldShade)"/>
+  <!-- Highlights -->
+  <path d="M196 310 L118 618" stroke="#d46585" stroke-width="2" stroke-opacity="0.28"/>
+  <path d="M316 310 L394 618" stroke="#d46585" stroke-width="2" stroke-opacity="0.28"/>
+  <!-- Princess seams on bodice -->
+  <path d="M218 128 Q210 200 218 272" stroke="#3e0d1d" stroke-width="1.6" stroke-opacity="0.5" fill="none"/>
+  <path d="M294 128 Q302 200 294 272" stroke="#3e0d1d" stroke-width="1.6" stroke-opacity="0.5" fill="none"/>
+</svg>

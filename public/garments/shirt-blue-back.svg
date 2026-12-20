@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 580" fill="none">
+  <defs>
+    <linearGradient id="shirtBack" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6fa8dc"/>
+      <stop offset="55%" stop-color="#4e8bc2"/>
+      <stop offset="100%" stop-color="#356c9e"/>
+    </linearGradient>
+  </defs>
+  <path d="M138 92 L48 164 L82 238 L142 198 L142 105 Z" fill="url(#shirtBack)" stroke="#2a5a85" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M374 92 L464 164 L430 238 L370 198 L370 105 Z" fill="url(#shirtBack)" stroke="#2a5a85" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M196 62 C218 50 294 50 316 62 L374 92 L368 205 L362 508 C312 528 200 528 150 508 L144 205 L138 92 Z" fill="url(#shirtBack)" stroke="#2a5a85" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Back yoke seam -->
+  <path d="M140 154 Q256 168 372 154" stroke="#244e75" stroke-width="2.2" fill="none"/>
+  <path d="M140 160 Q256 174 372 160" stroke="#9ac9f0" stroke-width="1" stroke-opacity="0.5" fill="none"/>
+  <!-- Center box pleat -->
+  <line x1="248" y1="162" x2="248" y2="514" stroke="#2a5a85" stroke-width="1.6" stroke-opacity="0.45"/>
+  <line x1="264" y1="162" x2="264" y2="514" stroke="#2a5a85" stroke-width="1.6" stroke-opacity="0.45"/>
+  <!-- Collar band -->
+  <path d="M196 62 Q256 76 316 62 Q256 44 196 62 Z" fill="#7ab3e4" stroke="#2a5a85" stroke-width="2"/>
+  <path d="M150 494 Q256 516 362 494" stroke="#234c70" stroke-width="1.5" stroke-dasharray="5 4" fill="none"/>
+</svg>

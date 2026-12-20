@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 660" fill="none">
+  <defs>
+    <linearGradient id="pantsBack" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2c394b"/>
+      <stop offset="50%" stop-color="#415064"/>
+      <stop offset="100%" stop-color="#232e3f"/>
+    </linearGradient>
+  </defs>
+  <path d="M104 42 L356 42 L368 184 L334 612 L254 612 L232 252 L228 252 L206 612 L126 612 L92 184 Z" fill="url(#pantsBack)" stroke="#1e293b" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M104 42 L356 42 L358 84 L102 84 Z" fill="#354357" stroke="#1e293b" stroke-width="2"/>
+  <!-- Center back seam -->
+  <line x1="230" y1="84" x2="230" y2="252" stroke="#1e293b" stroke-width="2"/>
+  <!-- Back welt pockets -->
+  <rect x="132" y="138" width="66" height="10" rx="2" fill="#222d3c" stroke="#1e293b" stroke-width="1.4"/>
+  <rect x="262" y="138" width="66" height="10" rx="2" fill="#222d3c" stroke="#1e293b" stroke-width="1.4"/>
+  <circle cx="165" cy="143" r="3" fill="#94a3b8"/>
+  <circle cx="295" cy="143" r="3" fill="#94a3b8"/>
+  <line x1="126" y1="592" x2="206" y2="592" stroke="#1e293b" stroke-width="1.8" stroke-dasharray="5 3"/>
+  <line x1="254" y1="592" x2="334" y2="592" stroke="#1e293b" stroke-width="1.8" stroke-dasharray="5 3"/>
+</svg>
